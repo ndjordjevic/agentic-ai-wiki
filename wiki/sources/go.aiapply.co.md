@@ -16,6 +16,7 @@ related:
   - AienTech-dossier
 product: aiapply
 detail_level: standard
+studied: true
 created: 2026-07-04
 updated: 2026-10-28
 ---

@@ -19,6 +19,7 @@ related:
   - eve.dev
 product: eve-analyst
 detail_level: standard
+studied: true
 created: 2026-07-21
 updated: 2026-10-28
 ---

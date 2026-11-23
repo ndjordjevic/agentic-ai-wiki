@@ -6,6 +6,7 @@ tags: [crm, sales-automation, pipeline-management, ai-sales-assistant, email-mar
 related: [hunter.io, zapier.com]
 product: pipedrive
 detail_level: standard
+studied: true
 created: 2026-06-18
 updated: 2026-10-28
 ---

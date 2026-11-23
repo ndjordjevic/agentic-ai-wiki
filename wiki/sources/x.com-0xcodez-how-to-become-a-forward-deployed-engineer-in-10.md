@@ -17,6 +17,7 @@ related:
   - slavingia-skills
 product: x.com-0xcodez-how-to-become-a-forward-deployed-engineer-in-10
 detail_level: standard
+studied: true
 created: 2026-07-31
 updated: 2026-10-28
 ---

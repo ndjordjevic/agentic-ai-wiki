@@ -20,6 +20,7 @@ related:
   - AienTech-dossier
 product: career-ops
 detail_level: standard
+studied: true
 created: 2026-06-11
 updated: 2026-10-28
 ---

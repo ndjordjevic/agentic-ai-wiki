@@ -14,6 +14,7 @@ related:
   - producthunt.com
 product: planana
 detail_level: standard
+studied: true
 created: 2026-05-13
 updated: 2026-10-28
 ---
