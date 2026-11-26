@@ -16,10 +16,11 @@ related:
   - sequentialthinking-mcp
   - INSANE0777-Awwwards-mcp
   - responsively-org-responsively-app
+  - vercel-labs-agent-desktop
 product: amimcp
 detail_level: standard
 created: 2026-11-09
-updated: 2026-11-09
+updated: 2026-11-26
 studied: true
 
 ---

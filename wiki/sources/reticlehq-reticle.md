@@ -20,10 +20,11 @@ related:
   - qa.tech
   - browse.sh
   - RiskAverseTech-toolgate
+  - vercel-labs-agent-desktop
 product: reticle
 detail_level: standard
 created: 2026-10-27
-updated: 2026-10-28
+updated: 2026-11-26
 studied: true
 
 ---

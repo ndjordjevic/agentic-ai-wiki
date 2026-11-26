@@ -392,4 +392,5 @@ created: 2026-04-28
 | [[alexandria.firecrawl.dev]] | web | standard | 2026-11-14 | companion: firecrawl/skills — structured data providers for agents |
 | [[blog.n8n.io]] | web | standard | 2026-11-16 | companion: n8n-io/nod — Nod personal agent launch |
 | [[NVIDIA-SkillEvaluator]] | github | standard | 2026-11-20 | Multi-tier skill eval + CI templates (~4.2k★, v1.0.1) |
-_380 sources ingested._
+| [[vercel-labs-agent-desktop]] | github | standard | 2026-11-26 | Computer-use CLI via OS accessibility tree (~26.8k★, v1.3.1) |
+_381 sources ingested._

@@ -6,6 +6,11 @@ created: 2026-04-28
 
 # Agentic AI Frameworks wiki — log
 
+## 2026-11-26 | ingest | vercel-labs-agent-desktop | Computer-use CLI via OS accessibility tree (v1.3.1)
+
+- Created: wiki/sources/vercel-labs-agent-desktop.md
+- Updated: wiki/index.md, wiki/overview.md, wiki/categories.md, wiki/log.md, raw/github/README.md, inbox.md; related on vercel-labs-agent-browser, microsoft-playwright-mcp, browser-use.com, tapkit.ai, skills.sh, thomas-luebker-amimcp, reticlehq-reticle, Ying-Kai-Liao-jev-browser
+
 ## 2026-11-20 | ingest | NVIDIA-SkillEvaluator | Multi-tier skill eval framework + CI templates (v1.0.1)
 
 - Created: wiki/sources/NVIDIA-SkillEvaluator.md

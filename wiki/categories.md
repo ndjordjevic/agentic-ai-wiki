@@ -1,7 +1,7 @@
 ---
 type: categories
 domain: "Agentic AI Frameworks"
-updated: 2026-11-23
+updated: 2026-11-26
 ---
 
 # Agentic AI Frameworks — by category
@@ -21,7 +21,7 @@ updated: 2026-11-23
 - [[#Spec-driven dev, planning & tasks|Spec-driven dev, planning & tasks]] (17/17 studied)
 - [[#Coding agents, IDEs & dev environments|Coding agents, IDEs & dev environments]] (34/34 studied)
 - [[#Knowledge, RAG, memory & context|Knowledge, RAG, memory & context]] (34/46 studied)
-- [[#Browser & web automation|Browser & web automation]] (17/17 studied)
+- [[#Browser & web automation|Browser & web automation]] (18/18 studied)
 - [[#Terminal, session & parallel-agent runners|Terminal, session & parallel-agent runners]] (12/12 studied)
 - [[#Model infra, ML & providers|Model infra, ML & providers]] (21/21 studied)
 - [[#Workflow automation & no-code platforms|Workflow automation & no-code platforms]] (10/10 studied)
@@ -296,6 +296,7 @@ updated: 2026-11-23
 - [x] [[tapkit.ai]] — extends this wiki's agent-UI-control cluster from the browser into the physical device: where [[browser-use.com]] and [[browserbase.com]] give agents a screenshot → vision-model → action loop again…
 - [x] [[Tencent-BrowserSkill]] — takes a third design point in this wiki's browser-automation-for-agents cluster: instead of a hosted headless browser API like [[browserbase.com]] or an in-process automation library like [[browser…
 - [x] [[vercel-labs-agent-browser]] — introduces agent-browser, Vercel Labs' open-source native Rust CLI for browser automation purpose-built for AI agents (34,229 stars, Apache-2.0, v0.27.0). Unlike [[microsoft-playwright-mcp]] which…
+- [x] [[vercel-labs-agent-desktop]] — is Vercel Labs' computer-use CLI and C library (~26.8k★, Apache-2.0, v1.3.1) for seeing and operating desktop apps through the OS accessibility tree (AX / UI Automation / AT-SPI) with the same snapshot/ref JSON loop as [[vercel-labs-agent-browser]]…
 - [x] [[Ying-Kai-Liao-jev-browser]] — is jev-browser (~126★, MIT, v0.2.1) — browser automation where the LLM states goals and Typesafe Jev picks elements/actions via Playwright (library, CLI, MCP). Sits with [[browse.sh]], [[microsoft-…
 - [x] [[zenbu-labs-terminal-browser]] — approaches browser-automation-for-agents from a different angle again: rather than exposing an automation API against a browser, it puts a real Chromium browser's own pixels directly inside the ter…
 

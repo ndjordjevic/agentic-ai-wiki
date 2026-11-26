@@ -28,10 +28,11 @@ related:
   - Ying-Kai-Liao-jev-browser
   - only-cli-oc
   - blog.n8n.io
+  - vercel-labs-agent-desktop
 product: agent-browser
 detail_level: standard
 created: 2026-05-25
-updated: 2026-11-16
+updated: 2026-11-26
 studied: true
 
 ---

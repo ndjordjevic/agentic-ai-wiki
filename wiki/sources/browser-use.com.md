@@ -31,10 +31,11 @@ related:
   - Ying-Kai-Liao-jev-browser
   - apify-apify-mcp-server
   - blog.n8n.io
+  - vercel-labs-agent-desktop
 product: browser-use
 detail_level: standard
 created: 2026-06-15
-updated: 2026-11-16
+updated: 2026-11-26
 studied: true
 
 ---

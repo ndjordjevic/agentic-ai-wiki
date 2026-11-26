@@ -46,6 +46,7 @@ related:
   - voltagent-awesome-design-md
   - openvibe.sh
   - vercel-labs-agent-browser
+  - vercel-labs-agent-desktop
   - vercel.com
   - garrytan-gstack
   - open-design.ai
@@ -102,7 +103,7 @@ related:
 product: skills
 detail_level: standard
 created: 2026-04-30
-updated: 2026-11-20
+updated: 2026-11-26
 studied: true
 ---
 

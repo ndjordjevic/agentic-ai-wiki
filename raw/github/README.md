@@ -268,3 +268,4 @@ Immutable GitHub repo captures. Written by the fetch step; never edited manually
 | raw/github/firecrawl-skills.md | firecrawl/skills | 156 | main | none | 2026-11-14 | |
 | raw/github/n8n-io-nod.md | n8n-io/nod | 1829 | main | nod-v0.8.0 | 2026-11-16 | companion to blog.n8n.io |
 | raw/github/NVIDIA-SkillEvaluator.md | NVIDIA/SkillEvaluator | 4189 | main | v1.0.1 | 2026-11-20 | |
+| raw/github/vercel-labs-agent-desktop.md | vercel-labs/agent-desktop | 26756 | main | v1.3.1 | 2026-11-26 | |

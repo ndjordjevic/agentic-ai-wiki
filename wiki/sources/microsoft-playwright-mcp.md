@@ -34,10 +34,11 @@ related:
   - responsively-org-responsively-app
   - thomas-luebker-amimcp
   - only-cli-oc
+  - vercel-labs-agent-desktop
 product: playwright-mcp
 detail_level: standard
 created: 2026-05-25
-updated: 2026-11-10
+updated: 2026-11-26
 studied: true
 
 ---

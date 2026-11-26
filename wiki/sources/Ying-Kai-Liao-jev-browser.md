@@ -18,10 +18,11 @@ related:
   - browser-use.com
   - AgriciDaniel-jev-seo
   - responsively-org-responsively-app
+  - vercel-labs-agent-desktop
 product: jev-browser
 detail_level: standard
 created: 2026-10-28
-updated: 2026-10-28
+updated: 2026-11-26
 studied: true
 
 ---

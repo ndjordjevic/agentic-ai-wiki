@@ -13,10 +13,11 @@ related:
   - browser-use.com
   - browserbase.com
   - Tencent-BrowserSkill
+  - vercel-labs-agent-desktop
 product: tapkit
 detail_level: standard
 created: 2026-10-02
-updated: 2026-10-02
+updated: 2026-11-26
 studied: true
 
 ---
