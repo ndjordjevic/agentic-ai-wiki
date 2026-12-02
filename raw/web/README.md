@@ -178,3 +178,14 @@ Immutable web page/site captures. Written by the fetch step; never edited manual
 | raw/web/stageshow.md | stageshow | 1 | 2026-11-09 | |
 | raw/web/alexandria.firecrawl.dev.md | alexandria.firecrawl.dev | 8 | 2026-11-14 | |
 | raw/web/blog.n8n.io.md | blog.n8n.io | 11 | 2026-11-16 | companion: n8n-io/nod |
+| raw/web/cartesia.ai.md | cartesia.ai | 13 | 2026-12-02 | |
+| raw/web/fish.audio.md | fish.audio | 11 | 2026-12-02 | |
+| raw/web/github.com-canvas-commons.md | github.com-canvas-commons | 4 | 2026-12-02 | org-overview single-page capture; no companion |
+| raw/web/demotime.show.md | demotime.show | 12 | 2026-12-02 | |
+| raw/web/wavedrom.com.md | wavedrom.com | 6 | 2026-12-02 | companion: wavedrom/wavedrom |
+| raw/web/schemdraw.readthedocs.io.md | schemdraw.readthedocs.io | 10 | 2026-12-02 | |
+| raw/web/d2lang.com.md | d2lang.com | 13 | 2026-12-02 | companion: d2lang/d2 |
+| raw/web/descript.com.md | descript.com | 13 | 2026-12-02 | |
+| raw/web/blackmagicdesign.com.md | blackmagicdesign.com | 5 | 2026-12-02 | |
+| raw/web/opus.pro.md | opus.pro | 8 | 2026-12-02 | companion: opus-pro/opusclip-mcp |
+| raw/web/submagic.co.md | submagic.co | 7 | 2026-12-02 | |

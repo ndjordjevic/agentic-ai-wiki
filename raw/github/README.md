@@ -270,3 +270,19 @@ Immutable GitHub repo captures. Written by the fetch step; never edited manually
 | raw/github/NVIDIA-SkillEvaluator.md | NVIDIA/SkillEvaluator | 4189 | main | v1.0.1 | 2026-11-20 | |
 | raw/github/vercel-labs-agent-desktop.md | vercel-labs/agent-desktop | 26756 | main | v1.3.1 | 2026-11-26 | |
 | raw/github/HKUDS-CLI-Anything.md | HKUDS/CLI-Anything | 69659 | main | v0.4.0 | 2026-12-02 | |
+| raw/github/remotion-dev-remotion.md | remotion-dev/remotion | 77269 | main | v4.0.548 | 2026-12-02 | |
+| raw/github/code-hike-codehike.md | code-hike/codehike | 5401 | next | codehike@1.1.0 | 2026-12-02 | |
+| raw/github/resemble-ai-chatterbox.md | resemble-ai/chatterbox | 28362 | master | v0.1.2 | 2026-12-02 | |
+| raw/github/m-bain-whisperX.md | m-bain/whisperX | 26426 | main | v3.8.6 | 2026-12-02 | |
+| raw/github/ManimCommunity-manim.md | ManimCommunity/manim | 43250 | main | v0.22.1 | 2026-12-02 | |
+| raw/github/ManimCommunity-manim-voiceover.md | ManimCommunity/manim-voiceover | 331 | main | v0.4.0 | 2026-12-02 | |
+| raw/github/redotvideo-revideo.md | redotvideo/revideo | 4258 | main | none | 2026-12-02 | |
+| raw/github/shikijs-shiki-magic-move.md | shikijs/shiki-magic-move | 1508 | main | v1.4.0 | 2026-12-02 | |
+| raw/github/animotionjs-animotion.md | animotionjs/animotion | 1760 | main | @animotion/core@1.5.3 | 2026-12-02 | |
+| raw/github/wavedrom-wavedrom.md | wavedrom/wavedrom | 3531 | trunk | v2.1.2 | 2026-12-02 | companion to wavedrom.com |
+| raw/github/d2lang-d2.md | d2lang/d2 | 26013 | master | v0.10.1 | 2026-12-02 | companion to d2lang.com |
+| raw/github/opus-pro-opusclip-mcp.md | opus-pro/opusclip-mcp | 13 | main | v0.3.0 | 2026-12-02 | companion to opus.pro |
+| raw/github/ClipsAI-clipsai.md | ClipsAI/clipsai | 732 | main | none | 2026-12-02 | |
+| raw/github/blacktop-mcp-tts.md | blacktop/mcp-tts | 75 | main | v0.1.54 | 2026-12-02 | |
+| raw/github/cymcymcymcym-notes-to-video.md | cymcymcymcym/notes-to-video | 8 | main | v1.0.0 | 2026-12-02 | |
+| raw/github/LaplacianAI-manimvox.md | LaplacianAI/manimvox | 7 | main | v0.9.0 | 2026-12-02 | |

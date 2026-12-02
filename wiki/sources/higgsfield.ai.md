@@ -12,6 +12,8 @@ tags:
   - cinematic-ai
   - ugc-content
 related:
+  - blackmagicdesign.com
+  - opus.pro
   - canva.com
   - vercel.com
   - skills.sh
@@ -21,11 +23,12 @@ related:
   - seed.bytedance.com
   - latent-spaces-brag
   - img2threejs-img2threejs
+  - descript.com
 product: higgsfield
 detail_level: standard
 studied: true
 created: 2026-07-08
-updated: 2026-10-28
+updated: 2026-12-02
 ---
 
 Higgsfield is an AI-native creative suite for video, image, audio, and commercial content — positioning itself as a multi-model platform with 30+ partner and proprietary models (Sora 2, Kling 3.0, Veo 3.1, Seedance, Nano Banana, Soul, FLUX, and more). For this wiki it matters because Higgsfield ships agent-facing surfaces: **MCP & CLI** ("turn Claude into a creative engine"), **Supercomputer** (a Fable 5.0–powered superagent for end-to-end creative workflows), and **App Builder** (full-stack apps with Higgsfield models built in) — alongside a programmatic API at `platform.higgsfield.ai` with async queue semantics, webhooks, and a Python SDK.

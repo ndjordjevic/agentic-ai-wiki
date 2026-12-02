@@ -19,11 +19,12 @@ related:
   - Starmel-OpenSuperWhisper
   - focusee.imobie.com
   - parakeet-ai.com
+  - m-bain-whisperX
 product: hex.kitlangton.dev
 detail_level: standard
 studied: true
 created: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-02
 ---
 
 Hex (anomalyco/hex, ~1.1k★, MIT, app v2.3.1) is local-first voice dictation for Mac/Windows/Linux: hold a shortcut, speak, on-device ASR pastes at the cursor — with optional OpenCode post-processing, Annotate (screen+draw+talk → agent), CLI history, and a TypeScript SDK.

@@ -400,3 +400,27 @@ Drop URLs below under `## Pending`. Run `/pin-llm-wiki ingest <url>` to ingest a
 - [x] https://github.com/NVIDIA/SkillEvaluator <!-- ingested 2026-11-20 -->
 - [x] https://github.com/vercel-labs/agent-desktop <!-- ingested 2026-11-26 -->
 - [x] https://github.com/HKUDS/CLI-Anything <!-- ingested 2026-12-02 -->
+- [x] https://github.com/remotion-dev/remotion <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://github.com/code-hike/codehike <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://cartesia.ai/ <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://fish.audio/ <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://github.com/resemble-ai/chatterbox <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://github.com/m-bain/whisperX <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://github.com/ManimCommunity/manim <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://github.com/ManimCommunity/manim-voiceover <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://github.com/redotvideo/revideo <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://github.com/canvas-commons <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://github.com/shikijs/shiki-magic-move <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://github.com/animotionjs/animotion <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://demotime.show/ <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://wavedrom.com/ <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://schemdraw.readthedocs.io/ <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://d2lang.com/ <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://www.descript.com/ <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://www.blackmagicdesign.com/products/davinciresolve <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://www.opus.pro/ <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://www.submagic.co/ <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://github.com/ClipsAI/clipsai <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://github.com/blacktop/mcp-tts <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://github.com/cymcymcymcym/notes-to-video <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->
+- [x] https://github.com/LaplacianAI/manimvox <!-- note: queued 2026-12-02 from report "AI explainer video production tools" --> <!-- ingested 2026-12-02 -->

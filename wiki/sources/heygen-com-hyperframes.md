@@ -16,11 +16,14 @@ related:
   - calesthio-OpenMontage
   - bradautomates-claude-video
   - latent-spaces-brag
+  - redotvideo-revideo
+  - ManimCommunity-manim-voiceover
+  - remotion-dev-remotion
 product: hyperframes
 detail_level: standard
 studied: true
 created: 2026-10-30
-updated: 2026-10-30
+updated: 2026-12-02
 ---
 
 HyperFrames is an open-source Apache 2.0 framework from HeyGen that turns HTML, CSS, media, and seekable animations into deterministic MP4 videos — designed for AI coding agents as much as humans. Compositions are plain HTML with data attributes (no React requirement, no build step); a headless Chrome + FFmpeg pipeline seeks each frame and encodes the same input to the same output for CI and automated rendering. The repo ships a CLI, ~450-block catalog, agent skills/plugins, Studio UI, AWS Lambda rendering, and `frame.md` design-system templates for video.

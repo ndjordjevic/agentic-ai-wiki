@@ -15,10 +15,13 @@ related:
   - skills.sh
   - anthropics-skills
   - graphify.net
+  - schemdraw.readthedocs.io
+  - d2lang.com
+  - wavedrom.com
 product: archify
 detail_level: standard
 created: 2026-10-20
-updated: 2026-10-28
+updated: 2026-12-02
 studied: true
 
 ---

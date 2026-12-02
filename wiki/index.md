@@ -394,4 +394,28 @@ created: 2026-04-28
 | [[NVIDIA-SkillEvaluator]] | github | standard | 2026-11-20 | Multi-tier skill eval + CI templates (~4.2k★, v1.0.1) |
 | [[vercel-labs-agent-desktop]] | github | standard | 2026-11-26 | Computer-use CLI via OS accessibility tree (~26.8k★, v1.3.1) |
 | [[HKUDS-CLI-Anything]] | github | standard | 2026-12-02 | Agent-native CLI generator for any codebase + CLI-Hub (~69.7k★, v0.4.0) |
-_382 sources ingested._
+| [[remotion-dev-remotion]] | github | standard | 2026-12-02 | Remotion — React programmatic video + 14 agent skills, agent plugins, MCP (~77.3k★, v4.0.548) |
+| [[code-hike-codehike]] | github | standard | 2026-12-02 | Code Hike — Markdown+React/MDX codeblock annotations and layouts (~5.4k★, v1.1.0, MIT) |
+| [[cartesia.ai]] | web | standard | 2026-12-02 | Real-time voice AI — Sonic TTS, Ink streaming STT, Managed Agents voice-agent platform, MCP + skills |
+| [[fish.audio]] | web | standard | 2026-12-02 | Voice AI platform — S3 Pro/Drama 3 TTS, cloning, STT, voice-agent platform, MCP server + agent skills |
+| [[resemble-ai-chatterbox]] | github | standard | 2026-12-02 | Chatterbox — open-source TTS family: Turbo/Nano/Multilingual V3, voice cloning; retired Aug 2026 (~28.4k★, MIT) |
+| [[m-bain-whisperX]] | github | standard | 2026-12-02 | WhisperX — batched Whisper ASR + wav2vec2 word timestamps + diarization (~26.4k★, v3.8.6, BSD-2) |
+| [[ManimCommunity-manim]] | github | standard | 2026-12-02 | Manim Community — Python engine for programmatic math/explainer animations (~43.3k★, v0.22.1, MIT) |
+| [[ManimCommunity-manim-voiceover]] | github | standard | 2026-12-02 | Manim plugin for voiceover in Python — TTS services, word bookmarks, subcaptions (~331★, v0.4.0) |
+| [[redotvideo-revideo]] | github | standard | 2026-12-02 | Revideo — TypeScript code-defined video engine, headless render + React player (~4.3k★, MIT) |
+| [[github.com-canvas-commons]] | web | standard | 2026-12-02 | GitHub org for Canvas Commons — community fork of Motion Canvas (TS generator-based animation + editor, ~307★) |
+| [[shikijs-shiki-magic-move]] | github | standard | 2026-12-02 | Animated Shiki code blocks (Vue/React/Solid/Svelte); deprecated alias of @shikijs/magic-move (~1.5k★, v1.4.0) |
+| [[animotionjs-animotion]] | github | standard | 2026-12-02 | Animotion — Svelte + Reveal.js + Tailwind slides-as-code with animated code blocks (~1.8k★, core v1.5.3) |
+| [[demotime.show]] | web | standard | 2026-12-02 | VS Code extension for scripted live-coding demos — act/scene/move files, Markdown slides, video export, AI skills, MCP, Copilot mock server |
+| [[wavedrom.com]] | web | standard | 2026-12-02 | companion: wavedrom/wavedrom — WaveJSON/WaveQL text-to-SVG timing, register and logic diagrams; VCDrom + RTL Viz (MIT, ~3.5k★) |
+| [[schemdraw.readthedocs.io]] | web | standard | 2026-12-02 | Python circuit-schematic drawing library (v0.23): chained-method API, anchors, SVG/Matplotlib backends |
+| [[d2lang.com]] | web | standard | 2026-12-02 | companion: d2lang/d2 — text-to-diagram DSL: 3 layout engines, animation/video export, MCP server + agent skill |
+| [[descript.com]] | web | standard | 2026-12-02 | Text-based AI video/audio editor; Underlord co-editor, hosted OAuth MCP + API/CLI/Zapier |
+| [[blackmagicdesign.com]] | web | standard | 2026-12-02 | DaVinci Resolve 21 product page — all-in-one NLE/color/Fusion VFX/Fairlight audio suite; free + Studio |
+| [[opus.pro]] | web | standard | 2026-12-02 | companion: opus-pro/opusclip-mcp — OpusClip/Agent Opus AI video clipping + hosted MCP server (OAuth) |
+| [[submagic.co]] | web | standard | 2026-12-02 | AI short-form video editor — 118-language captions, Iris AI editing agent, Magic Clips, REST API + remote MCP server |
+| [[ClipsAI-clipsai]] | github | standard | 2026-12-02 | Clips AI — transcript-based long-video clipping + speaker-aware 9:16 resize (~732★, MIT, dormant) |
+| [[blacktop-mcp-tts]] | github | standard | 2026-12-02 | Go MCP TTS server (say/Voice/ElevenLabs/Gemini/OpenAI Realtime) + `speak` skill (~75★) |
+| [[cymcymcymcym-notes-to-video]] | github | standard | 2026-12-02 | Claude Code skill: notes→3Blue1Brown-style video via Manim + 4 TTS backends + cue-based AV sync |
+| [[LaplacianAI-manimvox]] | github | standard | 2026-12-02 | Agent skills + CLI for narrated Manim explainer videos: 10 voice engines, render-gating checks, 8 agent-framework adapters (~7★) |
+_406 sources ingested._

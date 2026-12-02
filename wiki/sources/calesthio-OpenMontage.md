@@ -12,16 +12,22 @@ tags:
   - open-source
   - agplv3
 related:
+  - opus.pro
+  - submagic.co
   - storytold
   - elevenlabs.io
   - bradautomates-claude-video
   - img2threejs-img2threejs
   - heygen-com-hyperframes
+  - redotvideo-revideo
+  - cymcymcymcym-notes-to-video
+  - LaplacianAI-manimvox
+  - remotion-dev-remotion
 product: openmontage
 detail_level: standard
 studied: true
 created: 2026-10-20
-updated: 2026-10-30
+updated: 2026-12-02
 ---
 
 OpenMontage is an open-source agentic video production system that turns an AI coding assistant (Claude Code, Cursor, Copilot, Windsurf, Codex, etc.) into a full production studio: **12 pipelines**, **100+ tools**, **700+ skill/production-knowledge files**, scored provider selection, Backlot live storyboard, and Remotion/HyperFrames/FFmpeg composition. ~70k GitHub stars, AGPLv3, homepage [openmontage.video](https://www.openmontage.video/). It can generate motion from stills *or* cut real footage from free/open archives into finished timelines — not only “Ken Burns over images.”
