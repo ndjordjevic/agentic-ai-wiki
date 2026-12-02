@@ -12,6 +12,7 @@ tags:
   - agentic-tooling
   - agent-infrastructure
 related:
+  - HKUDS-CLI-Anything
   - browse.sh
   - skills.sh
   - resend.com
@@ -25,7 +26,7 @@ related:
 product: must-have-clis-2026
 detail_level: standard
 created: 2026-05-30
-updated: 2026-11-03
+updated: 2026-12-02
 studied: true
 
 ---

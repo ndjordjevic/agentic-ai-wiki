@@ -399,3 +399,4 @@ Drop URLs below under `## Pending`. Run `/pin-llm-wiki ingest <url>` to ingest a
 - [x] https://blog.n8n.io/meet-nod/ <!-- ingested 2026-11-16 -->
 - [x] https://github.com/NVIDIA/SkillEvaluator <!-- ingested 2026-11-20 -->
 - [x] https://github.com/vercel-labs/agent-desktop <!-- ingested 2026-11-26 -->
+- [x] https://github.com/HKUDS/CLI-Anything <!-- ingested 2026-12-02 -->

@@ -12,6 +12,7 @@ tags:
   - ax-api
   - cross-platform
 related:
+  - HKUDS-CLI-Anything
   - vercel-labs-agent-browser
   - microsoft-playwright-mcp
   - browser-use.com
@@ -23,7 +24,7 @@ related:
 product: agent-desktop
 detail_level: standard
 created: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-02
 studied: true
 
 ---

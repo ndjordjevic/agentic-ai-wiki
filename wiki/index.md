@@ -393,4 +393,5 @@ created: 2026-04-28
 | [[blog.n8n.io]] | web | standard | 2026-11-16 | companion: n8n-io/nod — Nod personal agent launch |
 | [[NVIDIA-SkillEvaluator]] | github | standard | 2026-11-20 | Multi-tier skill eval + CI templates (~4.2k★, v1.0.1) |
 | [[vercel-labs-agent-desktop]] | github | standard | 2026-11-26 | Computer-use CLI via OS accessibility tree (~26.8k★, v1.3.1) |
-_381 sources ingested._
+| [[HKUDS-CLI-Anything]] | github | standard | 2026-12-02 | Agent-native CLI generator for any codebase + CLI-Hub (~69.7k★, v0.4.0) |
+_382 sources ingested._

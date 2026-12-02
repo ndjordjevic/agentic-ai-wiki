@@ -12,6 +12,7 @@ tags:
   - help-examples
   - token-efficiency
 related:
+  - HKUDS-CLI-Anything
   - must-have-clis-2026
   - shareai-lab-learn-claude-code
   - resend.com
@@ -26,7 +27,7 @@ related:
 product: x
 detail_level: standard
 created: 2026-06-06
-updated: 2026-11-10
+updated: 2026-12-02
 studied: true
 
 ---

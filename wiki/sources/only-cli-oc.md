@@ -12,6 +12,7 @@ tags:
   - web-fetch
   - only-cli
 related:
+  - HKUDS-CLI-Anything
   - jackwener-opencli
   - browse.sh
   - vercel-labs-agent-browser
@@ -25,7 +26,7 @@ related:
 product: oc
 detail_level: standard
 created: 2026-11-10
-updated: 2026-11-10
+updated: 2026-12-02
 studied: true
 
 ---

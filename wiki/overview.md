@@ -2,7 +2,7 @@
 type: overview
 domain: "Agentic AI Frameworks"
 created: 2026-04-28
-updated: 2026-11-26
+updated: 2026-12-02
 ---
 
 [[paperclip.ing]] introduces Paperclip, an open-source control plane for running autonomous AI-agent companies. It sits above agent runtimes like Claude Code, Codex, Cursor, OpenClaw, bash agents, and HTTP bots and provides the organizational layer those runtimes lack: an org chart with hierarchical reporting, a heartbeat execution loop that wakes agents on schedule, an atomic ticket system with checkout locks, per-agent budget enforcement with hard stops, board-level governance and approval gates, and complete multi-company data isolation in a single Node.js + React deployment. The source also shows how Paperclip packages this operating model into both a public product site and a companion GitHub repo with a built-in heartbeat skill, plugin system, portability features, and an actively maintained roadmap.
@@ -768,3 +768,5 @@ updated: 2026-11-26
 [[NVIDIA-SkillEvaluator]] is NVIDIA's multi-tier Agent Skills evaluator (~4.2k★, Apache-2.0, PyPI `skillevaluator` v1.0.1): Tier 1 quality/security/harness gates (SkillSpector + scanners), Tier 2 semantic overlap, Tier 3 live with/without-skill Harbor runs measuring Skill Lift, plus GitHub/GitLab CI templates and an installable agent skill. Part of NVIDIA Verified Skills with [[nvidia-skillspector]]; peer measurement tool [[edonadei-caliper]]; sits with [[skills.sh]] / [[anthropics-skills]].
 
 [[vercel-labs-agent-desktop]] is Vercel Labs' computer-use CLI and C library (~26.8k★, Apache-2.0, v1.3.1) for seeing and operating desktop apps through the OS accessibility tree (AX / UI Automation / AT-SPI) with the same snapshot/ref JSON loop as [[vercel-labs-agent-browser]], plus MCP stdio tools, compiled-in skills, and sandboxes — the desktop counterpart to browser agent CLIs like [[microsoft-playwright-mcp]] and device peers like [[tapkit.ai]].
+
+[[HKUDS-CLI-Anything]] is HKUDS's methodology and generator (~69.7k★, Apache-2.0, v0.4.0) for turning any software with a codebase into a stateful, agent-native CLI. Its `/cli-anything` Claude Code plugin runs a seven-phase pipeline (analysis, CLI design, implementation, tests, docs, a generated SKILL.md, and PyPI publishing), and each harness calls the real application's backend for rendering and export rather than reimplementing it. Unlike the agent-first CLI design guidance in [[x.com-ericzakariasson-building-clis-for-agents]] or the token-efficient web CLI [[only-cli-oc]], it targets existing GUI and professional software, so GIMP, Blender, and LibreOffice become structured command interfaces.

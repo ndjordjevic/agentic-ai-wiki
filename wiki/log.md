@@ -6,6 +6,11 @@ created: 2026-04-28
 
 # Agentic AI Frameworks wiki — log
 
+## 2026-12-02 | ingest | HKUDS-CLI-Anything | Agent-native CLI generator for any codebase (v0.4.0)
+
+- Created: wiki/sources/HKUDS-CLI-Anything.md
+- Updated: wiki/index.md, wiki/overview.md, wiki/categories.md, wiki/log.md, raw/github/README.md, inbox.md; related on x.com-ericzakariasson-building-clis-for-agents, must-have-clis-2026, only-cli-oc, vercel-labs-agent-desktop
+
 ## 2026-11-26 | ingest | vercel-labs-agent-desktop | Computer-use CLI via OS accessibility tree (v1.3.1)
 
 - Created: wiki/sources/vercel-labs-agent-desktop.md

@@ -1,7 +1,7 @@
 ---
 type: categories
 domain: "Agentic AI Frameworks"
-updated: 2026-11-26
+updated: 2026-12-02
 ---
 
 # Agentic AI Frameworks — by category
@@ -19,7 +19,7 @@ updated: 2026-11-26
 - [[#Agent Skills & plugins ecosystem|Agent Skills & plugins ecosystem]] (32/32 studied)
 - [[#MCP servers & integrations|MCP servers & integrations]] (24/24 studied)
 - [[#Spec-driven dev, planning & tasks|Spec-driven dev, planning & tasks]] (17/17 studied)
-- [[#Coding agents, IDEs & dev environments|Coding agents, IDEs & dev environments]] (34/34 studied)
+- [[#Coding agents, IDEs & dev environments|Coding agents, IDEs & dev environments]] (34/35 studied)
 - [[#Knowledge, RAG, memory & context|Knowledge, RAG, memory & context]] (34/46 studied)
 - [[#Browser & web automation|Browser & web automation]] (18/18 studied)
 - [[#Terminal, session & parallel-agent runners|Terminal, session & parallel-agent runners]] (12/12 studied)
@@ -212,6 +212,7 @@ updated: 2026-11-26
 - [x] [[greptile.com]] — represents the "central validation layer" role in AI-assisted development workflows: an automated AI code review agent that integrates with GitHub and GitLab as an app/webhook, builds a graph of th…
 - [x] [[happy.engineering]] — documents Happy Coder, the MIT-licensed mobile and web client (22k+ stars) for controlling Claude Code and Codex on machines you own — laptop, server, or Raspberry Pi — with real-time session sync,…
 - [x] [[hermes-agent.nousresearch.com]] — introduces Hermes Agent, an open-source autonomous agent by Nous Research (189k stars, MIT, v0.16.0 "The Surface Release") built around a closed learning loop that distinguishes it from session-sco…
+- [ ] [[HKUDS-CLI-Anything]] — is HKUDS's methodology and generator (~69.7k★, Apache-2.0, v0.4.0) for turning any software with a codebase into a stateful, agent-native CLI.
 - [x] [[justrach-nanoui]] — is a Zig 0.17 desktop framework (690★, MIT, v0.11.0) for tiny native GPU UIs or system-webview frontends with typed Zig↔TS IPC.
 - [x] [[kiro.dev]] — documents Kiro — Amazon's coding agent available as an IDE, CLI, and web interface, and the successor to Amazon Q Developer.
 - [x] [[kunchenguid-dotfiles]] — is a complete, reproducible macOS developer environment managed with nix-darwin, home-manager, and nix-homebrew — designed for agentic engineering.
@@ -296,7 +297,7 @@ updated: 2026-11-26
 - [x] [[tapkit.ai]] — extends this wiki's agent-UI-control cluster from the browser into the physical device: where [[browser-use.com]] and [[browserbase.com]] give agents a screenshot → vision-model → action loop again…
 - [x] [[Tencent-BrowserSkill]] — takes a third design point in this wiki's browser-automation-for-agents cluster: instead of a hosted headless browser API like [[browserbase.com]] or an in-process automation library like [[browser…
 - [x] [[vercel-labs-agent-browser]] — introduces agent-browser, Vercel Labs' open-source native Rust CLI for browser automation purpose-built for AI agents (34,229 stars, Apache-2.0, v0.27.0). Unlike [[microsoft-playwright-mcp]] which…
-- [x] [[vercel-labs-agent-desktop]] — is Vercel Labs' computer-use CLI and C library (~26.8k★, Apache-2.0, v1.3.1) for seeing and operating desktop apps through the OS accessibility tree (AX / UI Automation / AT-SPI) with the same snapshot/ref JSON loop as [[vercel-labs-agent-browser]]…
+- [x] [[vercel-labs-agent-desktop]] — is Vercel Labs' computer-use CLI and C library (~26.8k★, Apache-2.0, v1.3.1) for seeing and operating desktop apps through the OS accessibility tree (AX / UI Automation / AT-SPI) with the same snap…
 - [x] [[Ying-Kai-Liao-jev-browser]] — is jev-browser (~126★, MIT, v0.2.1) — browser automation where the LLM states goals and Typesafe Jev picks elements/actions via Playwright (library, CLI, MCP). Sits with [[browse.sh]], [[microsoft-…
 - [x] [[zenbu-labs-terminal-browser]] — approaches browser-automation-for-agents from a different angle again: rather than exposing an automation API against a browser, it puts a real Chromium browser's own pixels directly inside the ter…
 
@@ -460,4 +461,4 @@ updated: 2026-11-26
 - [x] [[summio.org]] — is Summio, an AI reading companion for iPhone (iOS 18+) that turns books, YouTube videos, articles, and PDFs into citation-grounded editorial summaries at four depth levels, with full-text RAG chat…
 - [x] [[x.com-0xcodez-how-to-become-a-forward-deployed-engineer-in-10]] — is a career-roadmap source rather than a tool or framework: a 10-step guide to the Forward Deployed Engineer / Applied AI Engineer role, framed around an MIT NANDA finding that 95% of 300 enterpris…
 
-_380 sources across 16 categories — 363 studied._
+_382 sources across 16 categories — 364 studied._
